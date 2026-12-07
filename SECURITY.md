@@ -1,6 +1,6 @@
 # Security Policy
 
-Report vulnerabilities privately from the repository’s Security tab. Use [Report a vulnerability](https://github.com/alexpekarovsky/cortex-skills-public/security/advisories/new) and omit tenant data or credentials.
+Report vulnerabilities privately from the repository’s Security tab. Use [Report a vulnerability](https://github.com/alexpekarovsky/cortex-skills/security/advisories/new) and omit tenant data or credentials.
 
 ## Secure usage
 

@@ -209,8 +209,8 @@ Before changing tenant state, get explicit approval for the tenant, target, and 
 
 ## Setup
 ```bash
-git clone https://github.com/alexpekarovsky/cortex-skills-public.git
-cd cortex-skills-public
+git clone https://github.com/alexpekarovsky/cortex-skills.git
+cd cortex-skills
 cp .env.example .env
 # Edit .env with your XSIAM API credentials
 python3 cortex_cli.py tenant-info  # verify connection

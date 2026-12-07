@@ -16,8 +16,8 @@ python3 cortex_cli.py get-endpoints --limit 5
 ## Install
 
 ```bash
-git clone https://github.com/alexpekarovsky/cortex-skills-public.git
-cd cortex-skills-public
+git clone https://github.com/alexpekarovsky/cortex-skills.git
+cd cortex-skills
 cp .env.example .env
 # Edit .env with your XSIAM credentials
 python3 cortex_cli.py tenant-info   # verify connection
@@ -42,7 +42,7 @@ CORTEX_MCP_PAPI_ADVANCED=0
 
 Copy skills to your global folder:
 ```bash
-cp .claude/skills/*.md ~/.claude/skills/
+cp -R .claude/skills/* ~/.claude/skills/
 ```
 
 Then invoke with:
